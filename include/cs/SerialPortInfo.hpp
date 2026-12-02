@@ -50,7 +50,7 @@ public:
     /// Baud rates the platform claims to support (same list as QSerialPortInfo).
     static std::vector<std::int32_t> standardBaudRates();
 
-private:
+protected:
     friend class SerialPort;
 
     SerialPortInfo(std::string portName, std::string systemLocation,
