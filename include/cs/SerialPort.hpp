@@ -58,7 +58,7 @@ public:
     SerialPort();
     explicit SerialPort(const std::string& portName);
     explicit SerialPort(const SerialPortInfo& info);
-    ~SerialPort();
+    virtual ~SerialPort();
 
     SerialPort(const SerialPort&)            = delete;
     SerialPort& operator=(const SerialPort&) = delete;
