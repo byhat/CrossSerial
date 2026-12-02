@@ -123,7 +123,7 @@ public:
     /// Replace the error callback (worker thread / writer's thread).
     void registerOnError(std::function<void(SerialError)> callback);
 
-private:
+protected:
     friend struct detail::AndroidAccess;  // delivers JNI read/error events (Android)
 
     // ---- shared buffer helpers (bufMx_ must be held) ----
